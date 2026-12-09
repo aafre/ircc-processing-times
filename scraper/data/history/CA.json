@@ -2203,5 +2203,14 @@
     "study": 35,
     "supervisa": null,
     "work": 112
+  },
+  {
+    "date": "2026-12-09",
+    "child_adopted": 900,
+    "child_dependent": 570,
+    "refugees_gov": null,
+    "study": 28,
+    "supervisa": null,
+    "work": 105
   }
 ]
