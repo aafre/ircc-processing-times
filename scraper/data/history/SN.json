@@ -2518,5 +2518,15 @@
     "supervisa": 25,
     "visitor": 69,
     "work": 77
+  },
+  {
+    "date": "2026-12-17",
+    "child_adopted": null,
+    "child_dependent": null,
+    "refugees_gov": null,
+    "study": 28,
+    "supervisa": 25,
+    "visitor": 69,
+    "work": 77
   }
 ]
